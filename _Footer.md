@@ -1,0 +1,1 @@
+VI Tester is an open source project maintained by [JKI](http://jki.net).
