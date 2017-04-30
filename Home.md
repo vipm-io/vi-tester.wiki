@@ -12,3 +12,4 @@ You can download and install VI Tester with VI Package Manager.
 Here are a list of useful resources for VI Tester:
 
 - [VI Tester Plug-ins and Extensions](VI-Tester-Plug-ins-and-Extensions)
+- [VI Tester FAQ](https://github.com/JKISoftware/JKI-VI-Tester/wiki/VI-Tester-FAQ)
