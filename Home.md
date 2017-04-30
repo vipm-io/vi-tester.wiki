@@ -17,8 +17,6 @@ Here are a list of useful resources for VI Tester:
 - [Download VI Tester](https://vipm.jki.net/package/jki_labs_tool_vi_tester)
 - [VI Tester Release Notes](http://forums.jkisoft.com/index.php?showtopic=1024)
 - [Submit a Bug / Request a Feature](https://github.com/JKISoftware/JKI-VI-Tester/issues)
-- [FAQ](http://forums.jkisoft.com/index.php?showtopic=968)
 - [Roadmap](http://forums.jkisoft.com/index.php?showtopic=986%22)
 - [Known Issues](http://forums.jkisoft.com/index.php?showtopic=1003)
-- [License](https://github.com/JKISoftware/JKI-VI-Tester/blob/master/LICENSE)
 - [Copyrights](http://forums.jkisoft.com/index.php?showtopic=964)
