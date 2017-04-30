@@ -1,0 +1,7 @@
+VI Tester is an object-oriented test framework. As such, it can be extended and customized in a variety of ways.
+
+The following is a listing of some of the VI Tester Plug-ins and Extensions:
+
+- [Advanced Comparisons for VI Tester](https://github.com/WiresmithTech/VITAC) by [WiresmithTech](https://github.com/WiresmithTech) - VI Tester Advanced Comparisons (VITAC) provides some more advanced comparison VIs to support use of VI tester in unit testing. For example, Comparisons of 1D arrays, reporting improvements (e.g. where in a string is a failure).
+
+- [JUnit XML Test Results](https://github.com/JKISoftware/JKI-VI-Tester-JUnit-XML-Test-Results) by [JKI](https://github.com/JKISoftware) - a simple Text Test Runner class that *outputs Test Results in [JUnit XML format](https://github.com/windyroad/JUnit-Schema)* that is supported by the [Jenkins](https://jenkins.io/) build automation tool for reporting on unit tests via the [Jenkins JUnit plugin](https://wiki.jenkins-ci.org/display/JENKINS/JUnit+Plugin]).
