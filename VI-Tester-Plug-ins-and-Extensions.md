@@ -1,3 +1,5 @@
+![2017-04-29_10-50-13](https://cloud.githubusercontent.com/assets/381432/25565532/5902a354-2d7d-11e7-88de-e366467daf5d.png)
+
 VI Tester is an object-oriented test framework. As such, it can be extended and customized in a variety of ways.
 
 ## List of Add-ons ##
