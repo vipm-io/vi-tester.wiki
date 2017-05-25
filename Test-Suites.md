@@ -1,4 +1,5 @@
-#About Test Suites
+# About Test Suites
+
 A Test Suite aggregates Test Cases and Test Suites (recursively). It's basically a tree structure.
 
 Test Suites are useful, both for aggregating (or grouping) sets of tests together, and also for allowing those groups to contain a common setup (initialization) and teardown (close) setup.
