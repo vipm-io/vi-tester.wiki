@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ### VI Tester is a great idea. How did JKI come up with it?
 VI Tester is based on the industry standard [xUnit](http://en.wikipedia.org/wiki/XUnit) software test architecture that is used in many other programming languages -- this architecture is very flexible and powerful, but also very easy for beginners to learn. So, we can't take credit for inventing the architecture, only for making it available to LabVIEW users.
 
@@ -19,7 +17,7 @@ We guess you could, but you'd be better off using a tool like [NI TestStand](htt
 [There's a great tutorial video here](http://forums.jki.net/topic/980-debugging-tests/).
 
 ### What's on the future roadmap for VI Tester?
-See here.
+See [here](http://forums.jkisoft.com/index.php?showtopic=986).
 
 ### Where can I learn more about testing software?
 There are a lot of books, websites, and other resources related to software testing.
