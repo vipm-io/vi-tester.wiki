@@ -2,10 +2,10 @@
 
 [VI Tester](https://github.com/JKISoftware/JKI-VI-Tester) is a software test framework for LabVIEW by [JKI](http://jki.net) that allows software developers to test their LabVIEW code (VIs). Software testing is a critical component of agile development and test driven development processes and is also critical for validating software functionality. VI Tester is based on the industry standard [xUnit](http://en.wikipedia.org/wiki/XUnit) software test architecture that is used in many other programming languages. This architecture is very flexible and powerful, but also very easy for beginners to learn.
 
-## Installation ##
-You can download and install VI Tester with VI Package Manager.
-
-**[Download VI Tester](https://vipm.jki.net/package/jki_labs_tool_vi_tester)**
+## Why use VI Tester? ##
+VI Tester helps you perform **unit testing on your VIs**. Unit testing is a way to validate that your code works at the lowest (i.e. unit) levels. In LabVIEW, the lowest level of testing is the VI. When you write effective unit tests you get two benefits:
+1. You can verify that when you modify code, you don't create unintended bugs
+2. when your tests fail, you can quickly pinpoint the root cause of your failure.
 
 ## Useful Resources ##
 
