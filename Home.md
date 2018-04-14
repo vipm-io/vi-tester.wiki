@@ -11,12 +11,12 @@ VI Tester helps you perform **unit testing on your VIs**. Unit testing is a way 
 
 Here are a list of useful resources for VI Tester:
 
-- [VI Tester Plug-ins and Extensions](VI-Tester-Plug-ins-and-Extensions)
-- [VI Tester FAQ](https://github.com/JKISoftware/JKI-VI-Tester/wiki/VI-Tester-FAQ)
+- [[VI Tester Plug-ins and Extensions]]
+- [[FAQ]]
 
 - [Download VI Tester](https://vipm.jki.net/package/jki_labs_tool_vi_tester)
 - [VI Tester Release Notes](http://forums.jkisoft.com/index.php?showtopic=1024)
 - [Submit a Bug / Request a Feature](https://github.com/JKISoftware/JKI-VI-Tester/issues)
-- [Roadmap](http://forums.jkisoft.com/index.php?showtopic=986%22)
+- [Roadmap](http://forums.jkisoft.com/index.php?showtopic=986)
 - [Known Issues](http://forums.jkisoft.com/index.php?showtopic=1003)
 - [Copyrights](http://forums.jkisoft.com/index.php?showtopic=964)
