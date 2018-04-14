@@ -7,6 +7,9 @@ VI Tester helps you perform **unit testing on your VIs**. Unit testing is a way 
 1. You can verify that when you modify code, you don't create unintended bugs
 2. when your tests fail, you can quickly pinpoint the root cause of your failure.
 
+## Supported Versions of LabVIEW
+VI Tester was originally released for LabVIEW 8.2.1. However the most up to date version of VI Tester only supports LabVIEW versions 2010, 2011, 2012, 2013, 2014, 2015, 2016, and 2017.
+
 ## Useful Resources ##
 
 Here are a list of useful resources for VI Tester:
