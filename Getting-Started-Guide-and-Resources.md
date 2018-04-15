@@ -1,14 +1,13 @@
 We've organized the information so that you can digest it at your own pace. We recommend that everyone start at the top and work your way down as far as you have time and interest.
 
 # Written Guides
-We're glad you like the idea of creating unit test. Here are some other resources
 
  - [[Installation]]
  - [[UI Overview]]
- - [Running Tests for a Project](http://forums.jkisoft.com/index.php?showtopic=974)
- - [Adding new Test Cases to a Project](http://forums.jkisoft.com/index.php?showtopic=979&st=0)
- - [Designing Tests](http://forums.jkisoft.com/index.php?showtopic=978)
- - [Debugging Tests](http://forums.jkisoft.com/index.php?showtopic=980)
+ - [[Creating New Tests]]
+ - [[Running Tests for a Project]]
+ - [[Testing Paradigms]]
+ - [[Debugging Tests]]
 
 # Blog Articles
 
