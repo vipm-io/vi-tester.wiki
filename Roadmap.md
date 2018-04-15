@@ -1,0 +1,6 @@
+- Run Test Programmatically -- high-level VIs for running tests programmatically (instead of from the VI Tester GUI)
+- Right-click on tests in VI Tester GUI: Skip / Don't Skip, Run Test, Open Test VI- 
+- Performance optimizations
+- Inheritance and overrides of custom Test Cases and Test Suites
+- Export test report 'Detailed Status' to printer/disk/clipboard
+- Improved project file integration
