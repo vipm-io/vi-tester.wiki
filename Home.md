@@ -10,16 +10,19 @@ VI Tester helps you perform **unit testing on your VIs**. Unit testing is a way 
 ## Supported Versions of LabVIEW
 VI Tester was originally released for LabVIEW 8.2.1. However the most up to date version of VI Tester only supports LabVIEW versions 2010, 2011, 2012, 2013, 2014, 2015, 2016, and 2017.
 
+## Supported Operating Systems
+VI Tester runs on LabVIEW 32-bit and LabVIEW 64-bit on Windows. Support for Linux and MacOS are currently being tracked and may be available in the next release. See [Issue 12](https://github.com/JKISoftware/JKI-VI-Tester/issues/12) which is tracking the progress and contains a experimental version for MacOS. 
+
 ## Useful Resources ##
 
 Here are a list of useful resources for VI Tester:
 
-- [[VI Tester Plug-ins and Extensions]]
+- [[Plug-ins and Extensions]]
 - [[FAQ]]
 
 - [Download VI Tester](https://vipm.jki.net/package/jki_labs_tool_vi_tester)
 - [VI Tester Release Notes](http://forums.jkisoft.com/index.php?showtopic=1024)
 - [Submit a Bug / Request a Feature](https://github.com/JKISoftware/JKI-VI-Tester/issues)
-- [Roadmap](http://forums.jkisoft.com/index.php?showtopic=986)
+- [[Roadmap]]
 - [Known Issues](http://forums.jkisoft.com/index.php?showtopic=1003)
 - [Copyrights](http://forums.jkisoft.com/index.php?showtopic=964)
