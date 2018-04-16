@@ -10,15 +10,6 @@ VI Tester is designed to test VIs. Your test methods must be members of a TestCa
 ### Can I use VI Tester to test my hardware?
 We guess you could, but you'd be better off using a tool like [NI TestStand](http://www.ni.com/teststand/), which was designed for testing hardware.
 
-### How do I create new tests?
-[There's a great tutorial video here](http://forums.jkisoft.com/index.php?showtopic=979)
-
-### How do I debug tests?
-[There's a great tutorial video here](http://forums.jki.net/topic/980-debugging-tests/).
-
-### What's on the future roadmap for VI Tester?
-See [here](http://forums.jkisoft.com/index.php?showtopic=986).
-
 ### Where can I learn more about testing software?
 There are a lot of books, websites, and other resources related to software testing.
 
