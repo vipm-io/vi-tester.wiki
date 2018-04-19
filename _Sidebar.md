@@ -1,6 +1,7 @@
 # Getting Started
  - [[Installation]]
  - [[UI Overview]]
+ - [[Terminology]]
  - [[Creating New Tests]]
  - [[Running Tests for a Project]]
  - [[Testing Paradigms]]
