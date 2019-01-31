@@ -17,6 +17,7 @@ VI Tester runs on LabVIEW 32-bit and LabVIEW 64-bit on Windows. Support for Linu
 
 Here are a list of useful resources for VI Tester:
 
+- [Getting Started Guide](https://github.com/JKISoftware/JKI-VI-Tester/wiki/Getting-Started-Guide-and-Resources)
 - [[Plug-ins and Extensions]]
 - [[FAQ]]
 
