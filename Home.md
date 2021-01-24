@@ -20,6 +20,7 @@ Here are a list of useful resources for VI Tester:
 - [Getting Started Guide](https://github.com/JKISoftware/JKI-VI-Tester/wiki/Getting-Started-Guide-and-Resources)
 - [[Plug-ins and Extensions]]
 - [[FAQ]]
+- [VI Tester Developers Guide](https://github.com/JKISoftware/JKI-VI-Tester/wiki/VI-Tester-Development-Guide)
 
 - [Download VI Tester](https://vipm.jki.net/package/jki_labs_tool_vi_tester)
 - [VI Tester Release Notes](http://forums.jkisoft.com/index.php?showtopic=1024)
