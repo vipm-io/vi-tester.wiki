@@ -5,7 +5,7 @@
 ### Goals and Objectives
 This next release has the following high-level goals:
 - Make it is easy for people to contribute to the project
-- Release the key contributions (Pull Requests) to VI Tester people have made since the last release (over a couple years ago)
+- Release the key contributions to VI Tester people have made since the last release (various Pull Requests)
 - Take inventory of needed improvements
 
 ### Key Tasks
